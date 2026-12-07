@@ -13,8 +13,8 @@ def translator(code):
      code = code.replace("altout", "as")
      code = code.replace("#src", "from")
      code = code.replace("fman", "open")
-     code = code.replace("lc", "lower()")
-     code = code.replace("uc", "upper()")
+     code = code.replace("lc", "lower")
+     code = code.replace("uc", "upper")
      code = code.replace("combine", "join")
      return code
 
